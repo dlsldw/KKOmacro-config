@@ -1,0 +1,1 @@
+# KKOmacro-config
