@@ -1,6 +1,6 @@
-LATEST_VERSION=29
+LATEST_VERSION=30
 FORCE_UPDATE=false
-UPDATE_URL=
+UPDATE_URL=https://play.google.com/store/apps/details?id=com.KKO.Macro.studio
 NOTICE_ID=0
 NOTICE_TITLE=
 NOTICE_MSG=
