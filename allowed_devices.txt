@@ -15,3 +15,4 @@ B1C43206 # 냠냐미
 F5B85ED5 # 자비
 #SIG1:F67jcc6yutI8h040GG0zs9APsiqZE3jgXMoWwpof6noL2zKZad0qEITsNe4cfzKiJMdqJc9HiZ9yilXSgl3gCg==
 4C51F970 # 후추
+69343EEC # 경호 원클릭
