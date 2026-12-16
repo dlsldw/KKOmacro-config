@@ -15,6 +15,6 @@ B1C43206 # 냠냐미 > 갤s26울트라
 F5B85ED5 # 자비
 4C51F970 # 후추
 69343EEC # 경호 원클릭
-DBFC1AB8 # 아기
+DBFC1AB8 # 아기 > 갤럭시s25
 997C9C9A # 비염 > 폴드7
-#SIG1:9ct6xoKVUWXHY5qtI3qNJmUCvxg+YgXpddLA03Yu6WwgMbCytVcpcBsKv8F3+CRw+DHhA4NBEKZeUp8UkoshCw==
+#SIG1:fy0+BEzm/j/tT46XgS6k9+FkuWPAWbJkwbKo70y5CknrXLWccw7J/uYipFlGSLLBzo3OjYhIe3FnwPBWnT9gBg==
