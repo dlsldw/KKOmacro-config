@@ -6,14 +6,14 @@ AA526D5D # 지갑센세
 3CB2A9B5 # 꼬
 35240A7D # 코낄
 BF5C09D5 # 내 폰
-7F479546 # 갱님
+7F479546 # 갱님 > 갤s25+
 64FF28F0 # 사천사
 0F7BAF03 # 마누라
 4F362359 # 지갑센세
 B50840EC # 안만
-B1C43206 # 냠냐미
+B1C43206 # 냠냐미 > 갤s26울트라
 F5B85ED5 # 자비
 4C51F970 # 후추
 69343EEC # 경호 원클릭
 DBFC1AB8 # 아기
-#SIG1:Zk0khX2EW4yPPmqPQvW26sXvs0BllYdR8CRDg+216MnMZpiSDJIIdAzwTTLvxzD/QEt/AOcidIvW31EeBuO0Cw==
+#SIG1:y5ghNkCUUbOU/63GmkVMvUvWsb/vpo+rWs5snx0hyBksqmGi/qxZ/uvKj2jDrE/3JuBMmYl1d7QdJLds4HE3Aw==
