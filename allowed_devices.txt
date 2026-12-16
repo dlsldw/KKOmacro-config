@@ -6,7 +6,7 @@ AA526D5D # 지갑센세
 3CB2A9B5 # 꼬
 35240A7D # 코낄
 BF5C09D5 # 내 폰
-7F479546 # 갱님 > 갤s25+
+06688D90 # 갱 > 갤럭시s25+
 64FF28F0 # 사천사
 0F7BAF03 # 마누라
 4F362359 # 지갑센세
@@ -17,4 +17,4 @@ F5B85ED5 # 자비
 69343EEC # 경호 원클릭
 DBFC1AB8 # 아기 > 갤럭시s25
 997C9C9A # 비염 > 폴드7
-#SIG1:fy0+BEzm/j/tT46XgS6k9+FkuWPAWbJkwbKo70y5CknrXLWccw7J/uYipFlGSLLBzo3OjYhIe3FnwPBWnT9gBg==
+#SIG1:cNnI+x38ooaJKUgGTJUvBJLgz63vRMCnIivDeBbzpaxSYz8rQRQf6BfKlEQekLMdKab3ahFXe3Dv7yRfD1JrDg==
