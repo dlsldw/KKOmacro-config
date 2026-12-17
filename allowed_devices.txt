@@ -19,4 +19,5 @@ DBFC1AB8 # 아기 > 갤럭시s25
 997C9C9A # 비염 > 폴드7
 951CD290 # 잔잔디 > 엘디
 27E7900B # 냠냐미 원클릭
+CBF7A4F1 # 아기 원클릭
 #SIG1:ogtH3IJEw9JezxApidEHhUnO6t2WCH2Mv4hcEV6Bib9SIuHtJz792QeLm5Vrm5qgyqf3DAq9jAH5N2Y/KjZBDw==
