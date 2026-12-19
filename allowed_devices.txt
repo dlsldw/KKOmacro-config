@@ -21,4 +21,5 @@ DBFC1AB8 # 아기 > 갤럭시s25
 27E7900B # 냠냐미 원클릭
 CBF7A4F1 # 아기 원클릭
 7F479546704A11A1 # 사진 기기
-#SIG1:lK/tT+2MOu+wnia2FrH05a65hsEYE9/uWSCOYP28R+p/VuuezBk3Il+jVN2VAzmbDnAFhnZ+xAnJtPmPpP/WDg==
+7F479546 # 갱 > 원클릭
+#SIG1:agV7lQN6FmVYOUavrg+Ys2f2pLSS9hmDyOlWU4xIDJB8XcUNdPa/E3kAAhGuROgsFebetF4Zen6xxse2bDEXAg==
