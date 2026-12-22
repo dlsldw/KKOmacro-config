@@ -1,7 +1,7 @@
-LATEST_VERSION=34
-FORCE_UPDATE=false
+LATEST_VERSION=110
+FORCE_UPDATE=true
 UPDATE_URL=https://play.google.com/store/apps/details?id=com.KKO.Macro.studio
 NOTICE_ID=0
 NOTICE_TITLE=
 NOTICE_MSG=
-#SIG1:DlFIa/JwSrQz/qoBopamit6j+YUks/X//tPhIlHoqeWYrrigbmieKqRveACXrq4OjLLyNahF1PXdtQZ6aquaAw==
+#SIG1:OAHIle3jNS54NToarUOW16KfZUJbHiUGFrlo5fFQQvYObj2txLE12bHcTb5p5NbDT0PGzvFKCWsMZ9Be8+qsDA==
