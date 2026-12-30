@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KKOmacro 개인정보처리방침</title>
+<style>
+:root{color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:#0d0f14;color:#e6e9ef;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans KR","Apple SD Gothic Neo",sans-serif;line-height:1.75;font-size:16px}
+.wrap{max-width:760px;margin:0 auto;padding:28px 20px 64px}
+header{border-bottom:1px solid #232a36;padding-bottom:14px;margin-bottom:20px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.brand{font-weight:700;font-size:18px;color:#00c9a7;text-decoration:none}
+nav a{color:#9aa4b2;text-decoration:none;font-size:14px;margin-left:12px}
+nav a.cur{color:#e6e9ef;font-weight:600}
+h1{font-size:24px;margin:14px 0 6px;line-height:1.35}
+h2{font-size:18px;margin:30px 0 10px;color:#ffffff;border-left:4px solid #00c9a7;padding-left:10px}
+h3{font-size:16px;margin:20px 0 6px;color:#d8dee9}
+p,li{color:#cfd6e2}
+a{color:#00c9a7}
+ul,ol{padding-left:22px}
+table{width:100%;border-collapse:collapse;margin:12px 0;font-size:14px}
+th,td{border:1px solid #2b3444;padding:8px 10px;text-align:left;vertical-align:top}
+th{background:#1a2130;color:#e6e9ef;white-space:nowrap}
+.meta{color:#9aa4b2;font-size:14px}
+.note{background:#161a22;border:1px solid #232a36;border-radius:12px;padding:14px 16px;margin:14px 0}
+footer{margin-top:44px;padding-top:18px;border-top:1px solid #232a36;color:#8b95a5;font-size:13px;line-height:1.8}
+footer b{color:#b8c1cf}
+.en{margin-top:38px;padding-top:18px;border-top:1px dashed #2b3444}
+.en h2{border-left-color:#5b8def}
+@media (max-width:480px){body{font-size:15px}.wrap{padding:20px 14px 48px}th{white-space:normal}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <a class="brand" href="./index.html">KKOmacro</a>
+  <nav><a href="./terms.html">이용약관</a><a href="./privacy.html" class="cur">개인정보처리방침</a></nav>
+</header>
+
+<h1>KKOmacro 개인정보처리방침</h1>
+<p class="meta">시행일: 2026년 12월 30일 · 버전 3.0</p>
+
+<h2>1. 개요 및 개인정보 처리자</h2>
+<p>경진큌(이하 "회사")은 모바일 앱 <b>KKOmacro</b>(패키지 <code>com.KKO.Macro.studio</code>, 이하 "서비스")의 이용자 정보를 아래와 같이 처리합니다. 서비스는 별도 회원가입이 없으며, 이름·이메일·전화번호·주소 같은 계정 정보를 수집하지 않습니다.</p>
+<table>
+  <tr><th>상호</th><td>경진큌</td></tr>
+  <tr><th>대표자 (개인정보보호책임자)</th><td>강경호</td></tr>
+  <tr><th>사업자등록번호</th><td>370-21-02106</td></tr>
+  <tr><th>통신판매업신고번호</th><td>2026-인천미추홀-1479</td></tr>
+  <tr><th>소재지</th><td>인천광역시 미추홀구</td></tr>
+  <tr><th>이메일</th><td><a href="mailto:rudggzzi@gmail.com">rudggzzi@gmail.com</a></td></tr>
+  <tr><th>전화</th><td><a href="tel:+821046894134">010-4689-4134</a></td></tr>
+</table>
+
+<h2>2. 처리하는 정보와 목적</h2>
+<table>
+  <tr><th>항목</th><th>목적</th><th>처리 위치</th></tr>
+  <tr><td><b>기기 코드</b> — 기기의 ANDROID_ID를 SHA-256 해시해 만든 16자리(이전 8자리) 코드</td><td>기기 인증, 등록 기기 확인, 기기별 구독 자격·광고 보상 상태 관리(기기 바인딩)</td><td>기기 내 계산 후 자체 서버(Cloudflare Worker)로 전송</td></tr>
+  <tr><td><b>Google Play 구매 정보</b> — 구매 토큰, 상품 ID</td><td>Pro 구독의 유효성 검증·확인(acknowledge)·환불/취소 반영</td><td>자체 서버 → Google Play Developer API</td></tr>
+  <tr><td><b>광고 보상 요청</b> — 기기 코드, 중복 방지용 임의 키(1회용)</td><td>하루 최대 3회 보상 한도 관리(원장은 7일 후 자동 삭제)</td><td>자체 서버(Cloudflare KV)</td></tr>
+  <tr><td><b>광고 식별·기기 정보</b> — 광고 ID, IP 주소, 기기/앱 정보 등</td><td>Google AdMob 보상형 광고 게재·측정·부정 방지</td><td>Google Mobile Ads SDK(Google LLC)</td></tr>
+  <tr><td><b>매크로 작업·이미지·설정·실행 로그·체험 사용 횟수</b></td><td>매크로 실행과 무료 체험 관리</td><td><b>기기 내에만 저장</b></td></tr>
+  <tr><td><b>화면 내용</b> (접근성 서비스·화면 캡처로 읽은 화면)</td><td>이용자가 설정한 매크로 판단(이미지·픽셀·글자 인식)</td><td><b>기기 메모리에서만 처리, 저장·전송하지 않음</b></td></tr>
+  <tr><td><b>AI 도우미 입력</b> — 이용자가 선택한 작업 정보·최근 실행 로그·질문, 이용자 본인의 API 키</td><td>이용자가 요청한 AI 검토·답변</td><td>이용자가 고른 AI 제공자에게 앱에서 직접 전송(회사 서버 미경유)</td></tr>
+  <tr><td><b>통신 기본 정보</b> — IP 주소, 접속 시각 등</td><td>파일 다운로드·결제 검증 등 통신 제공</td><td>Cloudflare, GitHub, Google의 정상 통신 과정에서 처리</td></tr>
+</table>
+<p><b>수집하지 않는 정보:</b> 이름, 생년월일, 전화번호, 이메일 주소, 주소, 주소록, 통화·문자 기록, 사진·동영상 파일, 위치 정보, 카드 번호 등 결제 수단 정보.</p>
+
+<h2>3. 보관 기간 및 파기</h2>
+<ul>
+  <li><b>기기 내 데이터</b>(작업, 이미지, 설정, 로그, 체험 사용 횟수)는 앱에서 삭제하거나 앱을 삭제하면 함께 삭제됩니다. 무료 체험 횟수·사용 시간은 앱 데이터 삭제로 초기화되지 않도록 기기 고유값으로 서명된 작은 상태 파일(<code>Download/KKOmacro/device_state.kkotrial</code>, Android 10 이상)에 함께 저장되며, 여기에는 사용 횟수·시간과 서명만 들어 있고 외부로 전송되지 않습니다.</li>
+  <li><b>서버 기록</b>(기기 코드, 구독 상태, 차단 기록)은 서비스 제공·환불·부정 사용 방지를 위해 필요한 기간 동안 보관하고, 목적을 달성하거나 이용자가 삭제를 요청하면 지체 없이 파기합니다. 광고 보상 원장은 <b>7일 후 자동 삭제</b>됩니다.</li>
+  <li>법령에 따라 보관이 필요한 경우 해당 기간 동안 보관합니다.</li>
+</ul>
+
+<h2>4. 제3자 제공·처리 위탁 및 국외 이전</h2>
+<p>회사는 이용자 정보를 판매하지 않습니다. 서비스 제공을 위해 아래 제3자의 서비스를 이용하며, 이 과정에서 정보가 해외로 이전될 수 있습니다.</p>
+<table>
+  <tr><th>수탁자 / 제공처</th><th>목적</th><th>이전 항목</th><th>국가</th></tr>
+  <tr><td>Google LLC (Google Play 결제, Play Developer API, AdMob)</td><td>인앱 결제 처리·구독 검증·보상형 광고 게재</td><td>구매 토큰·상품 ID, 광고 ID·IP·기기 정보 등</td><td>미국 등 Google 데이터센터 소재국</td></tr>
+  <tr><td>Cloudflare, Inc. (Cloudflare Workers·KV)</td><td>자체 서버 운영(기기 인증·구독 검증·보상 원장)</td><td>기기 코드, 구매 토큰·상품 ID, 보상 요청 키, 접속 IP</td><td>미국 등 Cloudflare 엣지 소재국</td></tr>
+  <tr><td>GitHub, Inc.</td><td>앱 설정·허용 기기 목록·업데이트 공지 파일 조회</td><td>접속 IP 등 기본 통신 정보</td><td>미국</td></tr>
+  <tr><td>이용자가 선택한 AI 제공자 (Google Gemini, OpenAI, Anthropic Claude, OpenRouter, Groq)</td><td>이용자가 요청한 AI 검토·답변</td><td>이용자가 확인 후 보낸 작업 정보·질문, 이용자 API 키</td><td>각 제공자의 서버 소재국</td></tr>
+</table>
+<p>자체 서버 주소는 <code>https://kkomacro-billing.rudggzzi.workers.dev</code>이며 Cloudflare Workers로 운영됩니다. 국외 이전을 원하지 않는 경우 서비스 이용을 중단하고 앱을 삭제할 수 있으며, 이미 이전된 정보의 삭제는 아래 문의처로 요청할 수 있습니다.</p>
+
+<h2>5. 앱 권한과 사용 목적</h2>
+<table>
+  <tr><th>권한</th><th>목적</th></tr>
+  <tr><td>접근성 서비스(AccessibilityService)</td><td>이용자가 만든 매크로 실행(터치·스와이프·기기 동작·화면 인식)</td></tr>
+  <tr><td>다른 앱 위에 표시(SYSTEM_ALERT_WINDOW)</td><td>게임·앱 화면 위에 플로팅 컨트롤러와 마커 표시</td></tr>
+  <tr><td>화면 캡처(MediaProjection) 및 전경 서비스</td><td>이미지·픽셀·글자 인식용 화면 읽기</td></tr>
+  <tr><td>알림(POST_NOTIFICATIONS)</td><td>실행 중 상태·자동 정지 안내 표시</td></tr>
+  <tr><td>배터리 최적화 제외(선택)</td><td>장시간 실행 시 시스템이 앱을 종료하지 않게 함</td></tr>
+  <tr><td>방해금지 모드 접근(선택)</td><td>실행 중 알림 방해 금지, 정지 시 원래 상태로 복원</td></tr>
+  <tr><td>WAKE_LOCK, RECEIVE_BOOT_COMPLETED</td><td>예약 실행 시각에 화면 깨우기, 재부팅 후 예약 복원</td></tr>
+  <tr><td>저장소 읽기/쓰기(Android 10 이하만)</td><td>공유 폴더의 텍스트 파일 읽기, 크래시 기록 저장</td></tr>
+  <tr><td>인터넷(INTERNET)</td><td>업데이트 공지·허용 기기 확인, 인앱 결제·서버 검증, 광고, AI 도우미(선택)</td></tr>
+  <tr><td>인앱 결제(com.android.vending.BILLING)</td><td>Pro 구독 결제(결제 라이브러리가 포함된 빌드에만 적용)</td></tr>
+</table>
+<h3>Google Play 접근성 API 사용 고지</h3>
+<div class="note">
+KKOmacro는 <b>이용자가 직접 만든 자동화(매크로)를 실행하기 위해서만</b> 접근성 서비스를 사용합니다. 이용자가 지정한 위치를 누르거나 끌고, 이용자가 지정한 이미지·픽셀·글자를 화면에서 찾는 데 이 권한을 씁니다. 화면에 표시된 개인 정보나 다른 앱의 내용을 <b>수집·저장·전송하지 않으며</b>, 광고나 사용자 추적에 사용하지 않습니다. 접근성 권한은 앱 첫 화면에서 사용 목적을 안내한 뒤 이용자가 직접 켭니다.
+</div>
+
+<h2>6. 기기 내 보안 확인</h2>
+<p>앱이 변조되었는지 <b>기기 안에서만</b> 확인합니다. 설치된 앱 중 정해진 목록의 결제 우회·후킹 도구 패키지 이름(16종)이 있는지, 앱 서명 인증서 지문, 루팅(su) 파일 존재 여부, 앱 자신의 메모리 맵을 확인하며, 그 밖의 앱 목록은 읽지 않습니다. 변조가 확인되면 Pro 혜택만 잠기고 앱은 무료 등급으로 계속 사용할 수 있습니다. 이 확인 결과는 기기 밖으로 전송되지 않습니다.</p>
+<p><b>앱 무결성(Play Integrity):</b> 서버에는 Google Play Integrity 판정을 지원하는 호환 경로가 마련되어 있으나, <b>현재 앱 버전은 Play Integrity API를 호출하지 않습니다.</b> 향후 적용하게 되면 앱 무결성 토큰이 서버로 전송되며 본 방침에 사전 고지합니다.</p>
+
+<h2>7. 이용자의 권리와 행사 방법</h2>
+<ul>
+  <li>이용자는 언제든지 기기 설정에서 접근성·화면 캡처·알림 등 권한을 철회할 수 있으며, 끄면 해당 기능만 동작하지 않습니다.</li>
+  <li>앱 안에서 작업·이미지·로그를 삭제하거나 앱을 삭제해 기기에 저장된 정보를 지울 수 있습니다.</li>
+  <li>서버에 보관된 기기 코드·구독 상태 등에 대한 열람·정정·삭제·처리 정지를 아래 이메일로 요청할 수 있으며, 회사는 지체 없이 처리합니다.</li>
+  <li>Pro 구독 해지·환불은 Google Play 계정 설정 또는 Google Play 고객지원을 통해 할 수 있습니다.</li>
+</ul>
+
+<h2>8. 안전성 확보 조치</h2>
+<p>회사는 통신 구간 암호화(HTTPS), 서버 관리자 기능의 접근 토큰 보호, 최소 수집 원칙 등 개인정보 보호를 위한 조치를 적용합니다. 결제 수단 정보는 회사가 저장하지 않습니다.</p>
+
+<h2>9. 아동의 개인정보</h2>
+<p>서비스는 만 14세 미만 아동을 대상으로 하지 않으며, 아동의 개인정보를 수집하지 않습니다.</p>
+
+<h2>10. 방침의 변경</h2>
+<p>본 방침이 변경되면 시행일과 변경 내용을 이 페이지 또는 앱 공지를 통해 알립니다.</p>
+
+<h2>11. 문의 및 고충처리</h2>
+<table>
+  <tr><th>개인정보보호책임자</th><td>강경호 (대표)</td></tr>
+  <tr><th>이메일</th><td><a href="mailto:rudggzzi@gmail.com">rudggzzi@gmail.com</a></td></tr>
+  <tr><th>전화</th><td><a href="tel:+821046894134">010-4689-4134</a></td></tr>
+  <tr><th>상호 / 사업자등록번호</th><td>경진큌 / 370-21-02106</td></tr>
+  <tr><th>통신판매업신고번호</th><td>2026-인천미추홀-1479 · 인천광역시 미추홀구</td></tr>
+</table>
+
+<div class="en">
+<h2>English Summary (Privacy Policy)</h2>
+<p><b>KKOmacro</b> — package <code>com.KKO.Macro.studio</code>. Data controller: <b>경진큌</b> (CEO Kang Gyeong-ho; Business Registration No. 370-21-02106; Mail-order Sales Registration No. 2026-인천미추홀-1479; Michuhol-gu, Incheon, Republic of Korea). Contact: rudggzzi@gmail.com · +82 10-4689-4134. Effective date: December 30, 2026 · Version 3.0.</p>
+<ul>
+  <li><b>No account.</b> We do not collect your name, email address, phone number, postal address, contacts, messages, photos, location, or payment card details.</li>
+  <li><b>Stays on your device:</b> macro jobs, cropped images, settings, execution logs, free-trial counters, and all screen content read through the Accessibility Service or MediaProjection. Screen content is processed in memory for automation only and is never stored or sent to us. A small signed counter file (<code>Download/KKOmacro/device_state.kkotrial</code>, Android 10+) keeps free-trial usage from resetting when app data is cleared; it contains no personal data and is not sent anywhere.</li>
+  <li><b>Sent to our server</b> (<code>https://kkomacro-billing.rudggzzi.workers.dev</code>, hosted on Cloudflare Workers): a <b>device code</b> (a SHA-256 hash of ANDROID_ID), a Google Play purchase token and product ID (to verify and acknowledge a Pro subscription through the Google Play Developer API), and a one-time key when claiming a rewarded-ad extension (daily limit of 3; the reward ledger is auto-deleted after 7 days). IP addresses are processed by Cloudflare, GitHub and Google as part of normal network communication.</li>
+  <li><b>Advertising:</b> Google AdMob / Google Mobile Ads SDK (publisher <code>pub-7649758713006829</code>) serves the optional rewarded ad that extends free run time. Google may process advertising ID, IP address and device information under Google's privacy policy. Ads are shown only when you choose to watch one.</li>
+  <li><b>AI helper (optional):</b> if you use it, the items you confirm (job info, recent logs, your question) and your own API key are sent directly from the app to the AI provider you choose (Gemini, OpenAI, Claude, OpenRouter or Groq). It does not pass through our server, and screenshots are never sent.</li>
+  <li><b>Play Integrity:</b> our server has a compatibility endpoint, but the current app version does not call the Play Integrity API; this policy will be updated before a version does.</li>
+  <li><b>Your choices:</b> you can revoke permissions in Android settings, delete jobs/images/logs in the app, uninstall the app to erase on-device data, and request access, correction or deletion of server records (device code, subscription status) at rudggzzi@gmail.com. Cancel subscriptions in Google Play.</li>
+  <li>The app is not directed to children under 14. Changes to this policy will be announced on this page.</li>
+</ul>
+</div>
+
+<footer>
+  <b>KKOmacro</b> · 경진큌 · 대표 강경호<br>
+  사업자등록번호 370-21-02106 · 통신판매업신고 2026-인천미추홀-1479<br>
+  인천광역시 미추홀구 · rudggzzi@gmail.com · 010-4689-4134
+</footer>
+</div>
+</body>
+</html>
